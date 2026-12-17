@@ -36,6 +36,7 @@ Explain in your own words the provider, the security group, the instance and the
 ## 4. Apply
 ![terraform apply output](images/Screenshot%20(201).png)
 ![terraform apply output](images/Screenshot%20(202).png)
+![terraform apply output](images/Screenshot%20(204).png)
 Public IP from the output block: `IP: 197.211.57.82`
 
 ## 5. Modify the Configuration
@@ -52,6 +53,7 @@ What I changed, what plan showed (1 to change), and the result.
 Both resources removed, confirmed in the console.
 ![terraform destroy output](images/Screenshot%20(203).png)
 ![terraform destroy output](images/Screenshot%20(204).png)
+![terraform destroy output](images/Screenshot%20(205).png)
 
 
 ## What I Learned
